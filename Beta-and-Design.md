@@ -28,4 +28,4 @@ Implementation changes were made, due to time and lack of a user interface speci
 * React Native - framework
 * NodeJS - local development server
 
-Next iteration is here 
+Next iteration is [here](https://github.com/elch89/Yoldot-App/wiki/Iteration-0---ZFR)
