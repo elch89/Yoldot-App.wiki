@@ -1,1 +1,1 @@
-[[Yoldot-App/אפיון יולדות.pdf|ALT]]
+[[https://github.com/elch89/Yoldot-App/blob/master/%D7%90%D7%A4%D7%99%D7%95%D7%9F_%D7%99%D7%95%D7%9C%D7%93%D7%95%D7%AA.pdf|ALT]]
