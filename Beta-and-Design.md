@@ -4,7 +4,7 @@
 3. Once data is collected, run a software for handling the data.
 
 # Documentation
-* _SRD_(link)
+* _SRD_ was not uploaded for Copyright reasons
 
 # Summery
 * The form was created at [_**www.yoldot.leidaraka.co.il/יולדות-מדרגות/**_](https://www.yoldot.leidaraka.co.il/%D7%99%D7%95%D7%9C%D7%93%D7%95%D7%AA-%D7%9E%D7%93%D7%A8%D7%92%D7%95%D7%AA/), using a WordPress plugin called WPForms.
