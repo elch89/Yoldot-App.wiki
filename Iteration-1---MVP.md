@@ -9,3 +9,5 @@ There have been a few setbacks due to family reasons. But overall it did not eff
 
 # Retrospective
 The client has decided, at the end of the iteration, to prostpone components to after the deadline and focus on showing the results from Beta on website. **Rating** component.  
+
+Next [Iteration 2 - UI and efficiency](https://github.com/elch89/Yoldot-App/wiki/Iteration-2---UI-and-efficiency)
