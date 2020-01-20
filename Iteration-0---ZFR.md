@@ -16,4 +16,4 @@ Following the clients review, changes needed to be made:
 * Podcasts component will not be worked on further, due to clients decision not to create them yet.
 
 
-next iteration: (Iteration 1 - MVP)
+next iteration: [Iteration 1 - MVP](https://github.com/elch89/Yoldot-App/wiki/Iteration-1---MVP)
