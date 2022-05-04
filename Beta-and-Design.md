@@ -27,5 +27,6 @@ Implementation changes were made, due to time and lack of a user interface speci
 * Python 3 - data analyzing
 * React Native - framework
 * NodeJS - local development server
+* Expo development tools
 
 Next iteration is [here](https://github.com/elch89/Yoldot-App/wiki/Iteration-0---ZFR)
